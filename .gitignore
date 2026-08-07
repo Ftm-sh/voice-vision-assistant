@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+shots/
+speaker_profiles/
+.venv/
+venv/
+.env
